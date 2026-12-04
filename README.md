@@ -1,5 +1,5 @@
 ## SFU's Computing Science Student Society Secretary
-> Aspiring Data Analyst and Information Technologist
+> Aspiring Data Engineer and Information Technologist
 
 ![Pablo from OFF credit: https://www.tumblr.com/scout-stims/747232923553497088/off-stamps-well-prolly-make-more-later-3](https://64.media.tumblr.com/a32af557d13a5efabc5022788e801bc2/2b46eb755591bf6c-73/s100x200/f0e5e2e78bc8cc036c660bf3af7a6a83d5f9987f.pnj)
 ![Professor Layton credit: https://www.tumblr.com/pr1sstuff/788448692933984256/various-layton-gif-stamps?](https://64.media.tumblr.com/329898faa29ce6c3d728927c4d533c50/9924c4bc7ae8ce1d-a4/s100x200/5bd3270b131ce52d0eab1a39458701ff88ff6065.gifv)
